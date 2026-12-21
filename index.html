@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<!-- saved from url=(0183)file:///C:/Users/MONSTER/AppData/Local/Packages/5319275A.WhatsAppDesktop_cv1g1gvanyjgm/LocalState/sessions/4A94F3A46193676FE13CC2C9B463287AE3DF043F/transfers/2026-51/afet-cantasi.html -->
+<html lang="tr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<title>Afet Çantası: Önce, An, Sonra</title>
+<meta name="claude:search" content="3. sınıf Hayat Bilgisi için üç aşamalı dijital afet sınıflandırma oyunu. Deprem kartları önce tek tek, sonra sürükleyerek afet öncesi, anı ve sonrası olarak ayrılır; ardından yanlış yerleşmiş kartlar bulunur.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f7f5ef;--fg:#1d2733;--card:#fff;--bd:#d9d4c5;--c1:#2f6fd6;--c2:#e07b1a;--c3:#2e9a5b;--ok:#2e9a5b;--bad:#c0392b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141a21;--fg:#eef1f4;--card:#1f2832;--bd:#3a4552;--c1:#6ea2f5;--c2:#f0a050;--c3:#5ccb8b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141a21;--fg:#eef1f4;--card:#1f2832;--bd:#3a4552;--c1:#6ea2f5;--c2:#f0a050;--c3:#5ccb8b;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0 auto;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:720px;padding:12px}
+h1{font-size:1.25rem;margin:4px 0}p{margin:4px 0}.sub{opacity:.85;font-size:.9rem}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.snd{background:var(--card);color:var(--fg);border:2px solid var(--bd);border-radius:99px;padding:8px 12px;font-size:1rem;cursor:pointer}
+.types{display:flex;gap:6px;margin:8px 0}
+.types button{flex:1;padding:10px 4px;border-radius:12px;border:2px solid var(--bd);background:var(--card);color:var(--fg);font-weight:700;font-size:.9rem;cursor:pointer}
+.types button.on{border-color:var(--fg);background:var(--fg);color:var(--bg)}
+.steps{display:flex;gap:4px;margin:6px 0}
+.steps div{flex:1;text-align:center;font-size:.7rem;padding:6px 2px;border-radius:8px;background:var(--card);border:2px solid var(--bd);line-height:1.2}
+.steps div.cur{border-color:var(--fg);font-weight:700}.steps div.dn{background:var(--ok);border-color:var(--ok);color:#fff}
+.prog{height:12px;background:var(--bd);border-radius:99px;overflow:hidden;margin-top:6px}.prog i{display:block;height:100%;width:0;background:var(--c3);transition:width .3s}
+.zones{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}
+.zone{background:var(--card);border:3px solid var(--zc);border-radius:14px;padding:6px;min-height:150px;display:flex;flex-direction:column;gap:6px}
+.zone h2{font-size:.8rem;margin:0;color:var(--zc);text-align:center;line-height:1.2}.zone h2 span{display:block;font-size:1.4rem}
+.zone.hot{box-shadow:0 0 0 4px var(--zc)}
+.deck{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;min-height:90px;background:var(--card);border:2px dashed var(--bd);border-radius:14px;padding:10px}
+.k{background:var(--card);border:2px solid var(--bd);border-radius:10px;padding:6px 4px;text-align:center;font:inherit;font-size:.76rem;line-height:1.2;cursor:grab;color:var(--fg);width:100%;touch-action:none;user-select:none;-webkit-user-select:none}
+.k .e{display:block;font-size:1.7rem}
+.deck .k{width:30%;min-width:92px;padding:10px 4px}
+.k.sel{border-color:var(--fg);box-shadow:0 0 0 3px var(--fg);transform:scale(1.04)}
+.k.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 18%,var(--card))}
+.k.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 15%,var(--card))}
+.ghost{position:fixed;z-index:99;width:100px!important;pointer-events:none;transform:translate(-50%,-50%) rotate(4deg);box-shadow:0 8px 20px rgba(0,0,0,.35);opacity:.95}
+.big{background:var(--card);border:3px solid var(--bd);border-radius:18px;text-align:center;padding:22px 10px;margin:12px 0;font-size:1.2rem;font-weight:700}
+.big .e{display:block;font-size:4rem;margin-bottom:6px}
+.zb{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.zb button{background:var(--card);border:3px solid var(--zc);color:var(--zc);border-radius:14px;padding:14px 2px;font-weight:700;font-size:.85rem;cursor:pointer;line-height:1.2}
+.zb button span{display:block;font-size:1.8rem}
+button.main{background:var(--fg);color:var(--bg);border:0;border-radius:12px;padding:14px;font-size:1rem;font-weight:700;width:100%;margin-top:10px;cursor:pointer}
+button.main:disabled{opacity:.35}button.alt{background:var(--card);color:var(--fg);border:2px solid var(--bd)}
+.msg{background:var(--card);border-left:6px solid var(--bad);border-radius:10px;padding:10px;margin-top:10px;font-size:.92rem}
+.msg.good{border-color:var(--ok)}.hint{font-weight:700;margin-top:6px}
+.reason{background:var(--card);border:2px solid var(--bd);border-radius:12px;padding:10px;margin-top:8px}
+.reason details{margin-top:6px;font-size:.9rem}
+.cf{position:fixed;top:-40px;z-index:98;font-size:1.6rem;pointer-events:none;animation:fall 2.6s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+</style>
+</head>
+<body>
+<div class="top"><h1>🎒 Afet Çantası: Önce, An, Sonra</h1><button class="snd" id="snd" aria-label="Sesli okuma">🔊</button></div>
+<div class="steps" id="steps"><div class="cur">1<br>Tek Tek Karar</div><div class="">2<br>Sürükle ve Yerleştir</div><div class="">3<br>Hata Avcısı</div></div>
+<p class="sub" id="ins">Kartı oku ve hangi zamana ait olduğuna karar ver.</p>
+<div class="prog"><i id="bar" style="width: 0%;"></i></div><p class="sub" id="pt">0 / 9 kart</p>
+<div id="s1" style="display: block;"><div class="big"><span class="e">🧱</span>Eşyaları duvara sabitlemek</div><div class="zb"><button style="--zc:var(--c1)" data-zb="0"><span>📅</span>Afet Öncesi</button><button style="--zc:var(--c2)" data-zb="1"><span>❗</span>Afet Anı</button><button style="--zc:var(--c3)" data-zb="2"><span>🚩</span>Afet Sonrası</button></div></div>
+<div id="board" style="display: none;"><div class="zones" id="zones"></div><div class="deck" id="deck" style="display: none;"></div></div>
+<div id="fb"></div>
+<div style="display:flex;gap:8px" id="btns"><button class="main alt" id="hint" style="width: 100%;">💡 İpucu</button><button class="main" id="chk" disabled="" style="display: none;">Kartları Çevir ve Kontrol Et!</button></div>
+
+<script>
+const Z=[
+{name:"Afet Öncesi",sub:"Hazırlık",ico:"📅",col:"var(--c1)"},
+{name:"Afet Anı",sub:"Korunma",ico:"❗",col:"var(--c2)"},
+{name:"Afet Sonrası",sub:"Güvenlik",ico:"🚩",col:"var(--c3)"}];
+const S=[
+{n:"🏠 Deprem",q:"Bu davranışı sarsıntı başlamadan mı, başlarken mi, bittikten sonra mı yapmak güvenli?",c:[
+["🧱","Eşyaları duvara sabitlemek",0,"Sarsıntı başlamadan önce eşyalar sabitlenir ki devrilip zarar vermesin."],
+["🎒","Afet çantası hazırlamak",0,"Çanta afetten önce hazırlanır; afet anında hazırlamaya zaman olmaz."],
+["📋","Aile afet eylem planı yapmak",0,"Ailece plan, afet olmadan önce konuşularak yapılır."],
+["🙇","Çök–Kapan–Tutun yapmak",1,"Sarsıntı sırasında başımızı ve vücudumuzu korumak için yapılır."],
+["🪟","Pencere ve ağır eşyadan uzak durmak",1,"Sarsıntı anında cam kırılabilir, ağır eşya düşebilir."],
+["🛗","Merdiven/asansör kullanmamak",1,"Sarsıntı sırasında merdiven ve asansör tehlikelidir."],
+["🏃","Toplanma alanına gitmek",2,"Sarsıntı bittikten sonra güvenli toplanma alanına gidilir."],
+["📞","Yetkililere ve aileye bilgi vermek",2,"Güvende olduktan sonra durumumuz bildirilir."],
+["🏚️","Hasarlı binalara girmemek",2,"Afet bittikten sonra hasarlı bina yeniden yıkılabilir."]]}];
+const SN=["Tek Tek Karar","Sürükle ve Yerleştir","Hata Avcısı"];
+const INS=["Kartı oku ve hangi zamana ait olduğuna karar ver.","9 kartı sürükle ya da kartı seçip sütuna dokun.","Tahtada 3 kart yanlış sütunda! Bul ve doğru yere taşı. Kartı seçip başka sütuna dokunabilirsin."];
+let T=0,C,pos,sel,errors,hints,done,locked,flag,order,stage,i1,pick,voice=true,drag=null,justDragged=false;
+const $=id=>document.getElementById(id);
+const shuf=a=>[...a].sort(()=>Math.random()-.5);
+function say(t){if(!voice||!window.speechSynthesis)return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang="tr-TR";u.rate=.95;speechSynthesis.speak(u)}catch(e){}}
+function start(t){T=t;C=S[t].c.map((a,i)=>({id:i,e:a[0],t:a[1],z:a[2],r:a[3]}));errors=0;hints=0;order=shuf(C.map(c=>c.id));
+ setStage(1)}
+function setStage(s){stage=s;sel=null;done=false;locked=new Set();flag=new Set();pos={};i1=0;$("fb").innerHTML="";
+ if(s===3){C.forEach(c=>pos[c.id]=c.z);shuf(C).slice(0,3).forEach(c=>{pos[c.id]=(c.z+1+Math.floor(Math.random()*2))%3})}
+ render()}
+function card(c,cls){return `<button class="k ${cls||''}" data-id="${c.id}"><span class="e">${c.e}</span>${c.t}</button>`}
+function zbtns(){return `<div class="zb">${Z.map((z,i)=>`<button style="--zc:${z.col}" data-zb="${i}"><span>${z.ico}</span>${z.name}</button>`).join('')}</div>`}
+function render(){
+ $("steps").innerHTML=SN.map((n,i)=>`<div class="${stage===i+1?'cur':(stage>i+1?'dn':'')}">${stage>i+1?'✓':i+1}<br>${n}</div>`).join('');
+ if(stage>4){$("steps").innerHTML=SN.map((n,i)=>`<div class="dn">✓<br>${n}</div>`).join('')}
+ $("ins").textContent=stage<=4?INS[stage-1]:"";
+ const sb=stage===1&&!done;
+ $("s1").style.display=stage===1?"block":"none";
+ $("board").style.display=(stage===2||stage===3)?"block":"none";
+ $("deck").style.display=stage===2?"flex":"none";
+ $("btns").style.display=(done||stage>3)?"none":"flex";
+ $("chk").style.display=stage===1?"none":"block";$("hint").style.width=stage===1?"100%":"36%";
+ let w=0,txt="";
+ if(stage===1){w=i1/9;txt=i1+" / 9 kart";const c=C[order[i1]];
+  $("s1").innerHTML=i1<9?`<div class="big"><span class="e">${c.e}</span>${c.t}</div>${zbtns()}`:"";
+  if(i1<9&&!justRendered1(c))say(c.t)}
+ if(stage===2||stage===3){
+  $("zones").innerHTML=Z.map((z,i)=>`<div class="zone" style="--zc:${z.col}" data-z="${i}"><h2><span>${z.ico}</span>${z.name}<br><small>(${z.sub})</small></h2>${
+   C.filter(c=>pos[c.id]===i).map(c=>card(c,locked.has(c.id)?'ok':flag.has(c.id)?'bad':(sel===c.id?'sel':''))).join('')}</div>`).join('');
+  const rest=order.filter(i=>pos[i]===undefined).map(i=>C[i]);
+  $("deck").innerHTML=rest.length?rest.map(c=>card(c,sel===c.id?'sel':'')).join(''):'Tüm kartlar yerleşti!';
+  const n=Object.keys(pos).length,wr=C.filter(c=>pos[c.id]!==c.z).length;
+  if(stage===2){w=n/9;txt=n+" / 9 kart yerleşti";$("chk").disabled=done||n<9}
+  else{w=(9-wr)/9;txt=wr?"Yanlış sütundaki kartları bul":"Hepsi doğru yerde!";$("chk").disabled=done}}
+ if(stage>4)w=1;
+ $("bar").style.width=(w*100)+"%";$("pt").textContent=txt;
+}
+let lastSaid=null;function justRendered1(c){if(lastSaid===c.id+"-"+T)return true;lastSaid=c.id+"-"+T;return false}
+function nextBtn(){if(stage===3)return `<button class="main" onclick="finish()">✔ Bitir ve sonucu gör</button>`;return `<button class="main" onclick="setStage(${stage+1})">➡️ Aşama ${stage+1}: ${SN[stage]}</button>`}
+function ok(msg){done=true;confetti(1);render();$("fb").innerHTML=`<div class="msg good"><b>${msg}</b></div>${nextBtn()}`;say(msg)}
+$("snd").onclick=()=>{voice=!voice;$("snd").textContent=voice?"🔊":"🔇";if(!voice&&window.speechSynthesis)speechSynthesis.cancel()};
+document.addEventListener("click",e=>{
+ const zb=e.target.closest("[data-zb]");
+ if(zb&&stage===1&&i1<9){const c=C[order[i1]];
+  if(+zb.dataset.zb===c.z){i1++;$("fb").innerHTML="";
+   if(i1===9){render();ok("Harika! 9 kartı tek tek doğru ayırdın.");return}
+   render();}
+  else{errors++;$("fb").innerHTML=`<div class="msg"><b>Tekrar dene.</b><div class="hint">🤔 Dur ve Düşün: ${S[T].q}</div></div>`;say("Dur ve düşün. "+S[T].q)}
+  return}
+ if(stage<2||stage>3||done||justDragged)return;
+ const k=e.target.closest(".k"),zn=e.target.closest(".zone");
+ if(k){const id=+k.dataset.id;if(locked.has(id))return;
+  if(pos[id]!==undefined&&stage===2){delete pos[id];sel=null}
+  else{sel=sel===id?null:id;if(sel!==null)say(C[id].t)}
+  flag.delete(id);$("fb").innerHTML="";render();return}
+ if(zn&&sel!==null){pos[sel]=+zn.dataset.z;flag.delete(sel);sel=null;$("fb").innerHTML="";render()}
+});
+document.addEventListener("pointerdown",e=>{
+ const k=e.target.closest(".k");if(!k||done||stage<2||stage>3||locked.has(+k.dataset.id))return;
+ drag={id:+k.dataset.id,x:e.clientX,y:e.clientY,moved:false,el:k,g:null}});
+document.addEventListener("pointermove",e=>{
+ if(!drag)return;
+ if(!drag.moved&&Math.hypot(e.clientX-drag.x,e.clientY-drag.y)>10){drag.moved=true;
+  const g=drag.el.cloneNode(true);g.classList.add("ghost");document.body.appendChild(g);drag.g=g;say(C[drag.id].t)}
+ if(drag.moved){drag.g.style.left=e.clientX+"px";drag.g.style.top=e.clientY+"px";
+  const z=document.elementFromPoint(e.clientX,e.clientY)?.closest(".zone");
+  document.querySelectorAll(".zone").forEach(n=>n.classList.toggle("hot",n===z))}});
+document.addEventListener("pointercancel",()=>{if(drag&&drag.g)drag.g.remove();drag=null;render()});
+document.addEventListener("pointerup",e=>{
+ if(!drag)return;const d=drag;drag=null;if(!d.moved)return;
+ d.g.remove();justDragged=true;setTimeout(()=>justDragged=false,50);
+ const el=document.elementFromPoint(e.clientX,e.clientY);const z=el&&el.closest(".zone");
+ if(z){pos[d.id]=+z.dataset.z;sel=null;flag.delete(d.id)}else if(stage===2&&el&&el.closest(".deck")){delete pos[d.id]}
+ $("fb").innerHTML="";render()});
+$("hint").onclick=()=>{hints++;let t;
+ if(stage===3){const w=C.find(c=>pos[c.id]!==c.z&&!flag.has(c.id));if(w){flag.add(w.id);render()}
+  t="Kırmızı kart yanlış sütunda. "+S[T].q}
+ else t=(sel!==null?"“"+C[sel].t+"” kartı için: ":(stage===1?"“"+C[order[i1]].t+"” kartı için: ":""))+S[T].q;
+ $("fb").innerHTML=`<div class="msg" style="border-color:var(--c2)"><div class="hint">💡 İpucu: ${t}</div></div>`;say(t)};
+$("chk").onclick=()=>{
+ const wrong=C.filter(c=>pos[c.id]!==c.z);
+ if(!wrong.length){ok(stage===2?"Harika! Tüm kartlar doğru sütunda.":"Hata avcısı oldun! Yanlış kartların hepsini buldun.");return}
+ errors++;
+ if(stage===2){C.forEach(c=>{if(pos[c.id]===c.z)locked.add(c.id)});wrong.forEach(c=>flag.add(c.id))}
+ render();
+ $("fb").innerHTML=`<div class="msg"><b>${stage===2?wrong.length+" kart başka sütuna ait olabilir.":"Hâlâ "+wrong.length+" kart yanlış sütunda."}</b><div class="hint">🤔 Dur ve Düşün: ${S[T].q}</div>${stage===2?'<p class="sub">Kırmızı kartlara dokun, desteye dönsün ve yeniden dene.</p>':'<p class="sub">Yanlış yerdeki kartı seçip doğru sütuna dokun.</p>'}</div>`;
+ say("Dur ve düşün. "+S[T].q)};
+function confetti(n){for(let i=0;i<(n?18:36);i++){const s=document.createElement("span");s.className="cf";s.textContent=["🎉","⭐","🎒","🎈"][i%4];s.style.left=Math.random()*95+"vw";s.style.animationDelay=Math.random()*.8+"s";document.body.appendChild(s);setTimeout(()=>s.remove(),3600)}try{navigator.vibrate&&navigator.vibrate(100)}catch(e){}}
+function finish(){
+ stage=5;done=true;render();confetti();
+ const lvl=errors===0&&hints===0?"Yardımsız":errors<=3?"İpucuyla":"Destek Gerekli";
+ $("fb").innerHTML=`<div class="msg good"><p><b>Hazırlıklı Birey aşamasını tamamladın! 🎉</b></p><p>Deprem için 3 aşamayı bitirdin.</p></div>
+ <h3>📝 Öğretmen Gözlem Kutusu</h3>
+ <div class="reason"><p>Hata: <b>${errors}</b> · İpucu: <b>${hints}</b> → Önerilen düzey: <b>${lvl}</b></p>
+ <p class="sub">Ölçütler: (1) Üç zaman ölçütünü ayırt etme, (2) 9 kartı doğru tasnif etme. Düzey: Yardımsız / İpucuyla / Destek Gerekli.</p></div>
+ <button class="main alt" onclick="start(${T})">🔄 Yeniden Oyna</button>`;
+ say("Tebrikler! Hazırlıklı Birey oldun.")}
+start(0);
+</script>
+
+
+</body></html>
